@@ -11,7 +11,7 @@
       "leetcode": "https://leetcode.com/u/_mayank_kanth_/"
     }
   },
-  "summary": "Backend & Generative AI Engineer with 1+ year of experience building and maintaining distributed microservices, tuning SQL performance, and debugging production systems, alongside hands-on GenAI development (RAG pipelines, LangGraph agents, and SSE streaming APIs). Built KahinPAY (an offline distributed UPI payment engine in Java 17 and Spring Boot with Redis-backed idempotency and ECDSA/RSA/AES-GCM cryptography), PetPuja (an autonomous LangGraph dining agent), and the Autonomous Candidate AI Copilot. Daily user of AI coding tools including Claude Code and AntiGravity.",
+  "summary": "Backend & Generative AI Engineer with 1+ year of experience building and maintaining distributed microservices, tuning SQL performance, and debugging production systems, alongside hands-on GenAI development (RAG pipelines, LangGraph agents, Gemini Multimodal voice apps, and SSE streaming APIs). Built Awaaz ChemAI (a voice-first Hinglish GST billing & barcode dispatch sticker platform with Dual-Mode Gemini + Zero-Key Local NLP), KahinPAY (an offline distributed UPI payment engine in Java 17 and Spring Boot with Redis-backed idempotency and ECDSA/RSA/AES-GCM cryptography), PetPuja (an autonomous LangGraph dining agent), and the Autonomous Candidate AI Copilot. Daily user of AI coding tools including Claude Code and AntiGravity.",
   "metrics": [
     "Reduced average API response latency by ~28% across a distributed microservices backend.",
     "Accelerated database query execution times by ~40% across multi-million-row tables through SQL indexing strategies.",
@@ -21,8 +21,8 @@
   "skills": {
     "languages": ["Python", "Java", "SQL", "JavaScript", "HTML", "CSS"],
     "backend": ["Spring Boot", "FastAPI", "Spring MVC", "REST APIs", "SSE Streaming", "Microservices Architecture"],
-    "ai_ml": ["LangGraph", "LangChain", "Groq", "OpenAI GPT", "HuggingFace", "RAG (Retrieval-Augmented Generation)", "Human-in-the-Loop (HITL)", "Prompt Engineering", "Few-Shot Prompting"],
-    "databases": ["MySQL", "PostgreSQL", "Redis", "Relational Database Tuning & Indexing", "Vector Databases (AstraDB, Qdrant, ChromaDB)"],
+    "ai_ml": ["LangGraph", "LangChain", "Gemini Multimodal (google-genai)", "Groq", "OpenAI GPT", "HuggingFace", "RAG (Retrieval-Augmented Generation)", "Human-in-the-Loop (HITL)", "Prompt Engineering", "Few-Shot Prompting"],
+    "databases": ["MySQL", "PostgreSQL", "Redis", "SQLite", "Relational Database Tuning & Indexing", "Vector Databases (AstraDB, Qdrant, ChromaDB)"],
     "cloud_devops": ["AWS (EC2, S3, ELB)", "Kafka", "Redis", "Docker", "Git", "GitHub", "CI/CD"],
     "tools_observability": ["Postman", "Splunk", "Distributed Tracing"],
     "ai_assistants": ["Claude Code", "AntiGravity"],
@@ -58,6 +58,21 @@
     }
   ],
   "projects": [
+    {
+      "name": "Awaaz ChemAI – Voice-First Hinglish GST Billing & Dispatch Stickers",
+      "date": "Dec 2026",
+      "links": {
+        "github": "https://github.com/KANTHmayank/awaaz-chemai",
+        "live_demo": "https://awaaz-chemai.vercel.app/"
+      },
+      "technologies": ["Python", "FastAPI", "Gemini Multimodal", "RapidFuzz", "edge-tts (hi-IN)", "ReportLab PDF", "SQLite", "Docker"],
+      "description": "Voice-first Hinglish B2B billing assistant built for Indian water-treatment chemical SMBs (Scaler x Wispr Flow 'Build for Bharat' Hackathon) that turns natural spoken or typed Hinglish orders into GST-compliant A4 Tax Invoice PDFs and 2-column Code 128 barcode dispatch sticker sheets.",
+      "key_highlights": [
+        "Architected a Dual-Mode Strategy Pattern NLP layer combining native Gemini Multimodal audio/text structured parsing (google-genai) with a zero-key local Hinglish fallback (Hindi number-words + Regex + RapidFuzz), supporting non-destructive catalogue/rate inquiries, conversational edits, voice item removal, and an intent-aware live reasoning UI.",
+        "Engineered deterministic financial math using Python Decimal (ROUND_HALF_UP)—zero LLM arithmetic—automatically selecting intra-state CGST 9% + SGST 9% vs. inter-state IGST 18%, resolving weight-vs-container counts, and handling phonetic chemical code ambiguities.",
+        "Built print-ready ReportLab A4 GST Tax Invoice and 2-column Code 128 barcode Dispatch Stickers PDF exporters (guarded against missing rates), natural Indian Hindi neural TTS (edge-tts hi-IN-SwaraNeural with browser fallback), and SQLite invoice history with voice confirmation auto-save."
+      ]
+    },
     {
       "name": "KahinPAY – Offline Distributed UPI Payment Engine",
       "date": "Nov 2026",

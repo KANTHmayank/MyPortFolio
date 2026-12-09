@@ -1,15 +1,36 @@
 import React from 'react';
-import { ExternalLink, Sparkles, Layers, Cpu, ShieldAlert, CheckCircle2 } from 'lucide-react';
+import { ExternalLink, Sparkles, Layers, Cpu, ShieldAlert, CheckCircle2, Trophy } from 'lucide-react';
 import { GithubIcon } from './Icons';
 
 export default function ProjectsSection({ onAskAboutProject }) {
   const projects = [
     {
+      id: "awaaz-chemai",
+      featured: true,
+      title: "Awaaz ChemAI – Voice-First Hinglish GST Billing & Dispatch Stickers",
+      date: "Dec 2026",
+      badge: "Hackathon Build • Voice-First GenAI",
+      hackathon: {
+        event: 'Scaler × Wispr Flow "Build for Bharat" Hackathon',
+        theme: "Theme: Livelihoods & Small Business"
+      },
+      description: "Voice-first Hinglish B2B billing assistant that converts natural spoken or typed orders into GST-compliant A4 Tax Invoice PDFs and 2-column Code 128 barcode dispatch sticker sheets for Indian water-treatment chemical SMBs.",
+      architecture: [
+        "Architected a Dual-Mode Strategy Pattern NLP layer combining native Gemini Multimodal audio/text structured parsing (google-genai) with a zero-key local Hinglish fallback (Hindi number-words + Regex + RapidFuzz) and an intent-aware live thought-process UI.",
+        "Engineered deterministic financial math using Python Decimal (ROUND_HALF_UP) with zero LLM arithmetic—automatically computing intra-state CGST+SGST vs. inter-state IGST, weight-vs-container counts, and non-destructive catalogue/rate inquiries.",
+        "Built ReportLab A4 GST Invoice & 2-column Code 128 barcode Dispatch Sticker PDF generators, Indian Hindi neural TTS (edge-tts hi-IN-SwaraNeural), and SQLite invoice history with voice confirmation auto-save."
+      ],
+      technologies: ["Python", "FastAPI", "Gemini Multimodal", "RapidFuzz", "edge-tts (hi-IN)", "ReportLab PDF", "SQLite", "Docker"],
+      github: "https://github.com/KANTHmayank/awaaz-chemai",
+      liveDemo: "https://awaaz-chemai.vercel.app/",
+      promptQuery: "Explain the architecture of Awaaz ChemAI: how does the Dual-Mode Gemini + Zero-Key Local Hinglish NLP work, and how are deterministic GST invoices and barcode dispatch stickers generated?"
+    },
+    {
       id: "kahinpay",
       featured: true,
       title: "KahinPAY – Offline Distributed UPI Payment Engine",
       date: "Nov 2026",
-      badge: "Distributed Fintech • New",
+      badge: "Distributed Fintech • Flagship",
       description: "Built an offline-first distributed UPI payment engine where transactions spread across devices over a simulated BLE mesh via an epidemic gossip protocol and settle when any node regains internet connectivity.",
       architecture: [
         "Built an offline-first payment system where transactions propagate between devices over a simulated BLE mesh using an epidemic gossip protocol, settling automatically via any device regaining connectivity.",
@@ -105,7 +126,7 @@ export default function ProjectsSection({ onAskAboutProject }) {
         {projects.map((proj) => (
           <div 
             key={proj.id} 
-            className={`project-card glass-panel ${proj.featured ? 'project-card-featured' : ''}`}
+            className={`project-card glass-panel ${proj.featured ? 'project-card-featured' : ''} ${proj.hackathon ? 'project-card-hackathon' : ''}`}
             id={`project-card-${proj.id}`}
           >
             <div className="project-card-header">
@@ -114,6 +135,19 @@ export default function ProjectsSection({ onAskAboutProject }) {
                 <span className="project-date">{proj.date}</span>
               </div>
               <h3 className="project-title">{proj.title}</h3>
+              {proj.hackathon && (
+                <div className="project-hackathon-ribbon">
+                  <div className="project-hackathon-main">
+                    <span className="hackathon-trophy-badge" aria-hidden="true">
+                      <Trophy size={13} />
+                    </span>
+                    <span>
+                      Built for <strong>{proj.hackathon.event}</strong>
+                    </span>
+                  </div>
+                  <span className="hackathon-theme-pill">{proj.hackathon.theme}</span>
+                </div>
+              )}
               <p className="project-desc">{proj.description}</p>
             </div>
 

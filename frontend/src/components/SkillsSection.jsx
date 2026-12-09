@@ -6,7 +6,7 @@ export default function SkillsSection() {
     {
       title: "Generative AI & LLM Systems",
       icon: <Cpu size={20} className="cat-icon icon-purple" />,
-      skills: ["LangGraph", "LangChain", "Groq Cloud", "OpenAI GPT", "HuggingFace", "RAG Pipelines", "Human-in-the-Loop (HITL)", "Prompt Engineering", "Few-Shot Routing"]
+      skills: ["LangGraph", "LangChain", "Gemini Multimodal", "Groq Cloud", "OpenAI GPT", "HuggingFace", "RAG Pipelines", "Human-in-the-Loop (HITL)", "Prompt Engineering", "Few-Shot Routing"]
     },
     {
       title: "Backend & Microservices",
@@ -16,7 +16,7 @@ export default function SkillsSection() {
     {
       title: "Databases & Vector Stores",
       icon: <Database size={20} className="cat-icon icon-cyan" />,
-      skills: ["MySQL", "PostgreSQL", "Redis", "SQL Indexing & Tuning", "Vector Databases", "AstraDB", "Qdrant", "ChromaDB"]
+      skills: ["MySQL", "PostgreSQL", "Redis", "SQLite", "SQL Indexing & Tuning", "Vector Databases", "AstraDB", "Qdrant", "ChromaDB"]
     },
     {
       title: "Cloud, DevOps & Messaging",

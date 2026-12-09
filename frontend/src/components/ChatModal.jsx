@@ -7,17 +7,17 @@ import {
 import { API_BASE } from '../config';
 
 const SUGGESTIONS_EN = [
+  "How does Awaaz ChemAI combine Gemini Multimodal with a zero-key local Hinglish NLP fallback?",
   "How does KahinPAY handle offline BLE mesh gossip and Redis idempotency?",
   "What recent LeetCode questions has Mayank solved and which topics does he prefer?",
-  "Can you describe Mayank's PetPuja project and its LangGraph HITL architecture?",
-  "What measurable optimizations did Mayank deliver at Cognizant?"
+  "Can you describe Mayank's PetPuja project and its LangGraph HITL architecture?"
 ];
 
 const SUGGESTIONS_HI = [
+  "Awaaz ChemAI कैसे Gemini Multimodal और zero-key Hinglish NLP से GST बिल और स्टिकर्स बनाता है?",
   "KahinPAY ऑफलाइन BLE मेश गॉसिप और Redis इडेम्पोटेंसी कैसे संभालता है?",
   "Mayank ने हाल ही में कौन-से LeetCode प्रश्न हल किए हैं और वे कौन-से DSA टॉपिक्स पसंद करते हैं?",
-  "Mayank के PetPuja प्रोजेक्ट और उसके आर्किटेक्चर के बारे में बताएं?",
-  "Cognizant में Mayank ने कौन-सी प्रमुख उपलब्धियां और latency सुधार हासिल किए?"
+  "Mayank के PetPuja प्रोजेक्ट और उसके आर्किटेक्चर के बारे में बताएं?"
 ];
 
 export default function ChatModal({ isOpen, onClose, initialQuery }) {
@@ -25,7 +25,7 @@ export default function ChatModal({ isOpen, onClose, initialQuery }) {
   const [messages, setMessages] = useState([
     {
       role: "assistant",
-      content: "Hello! I am Mayank Kanth's official AI Representative powered by **Groq** (`openai/gpt-oss-20b`). Ask me about his distributed microservices & SQL tuning at Cognizant, **KahinPAY** (Java 17/Spring Boot/Redis), **PetPuja** (LangGraph), or even his **live LeetCode stats & recently solved DSA problems**!"
+      content: "Hello! I am Mayank Kanth's official AI Representative powered by **Groq** (`openai/gpt-oss-20b`). Ask me about his distributed microservices & SQL tuning at Cognizant, **Awaaz ChemAI** (Voice-First Hinglish GST & Gemini Multimodal), **KahinPAY** (Java 17/Spring Boot/Redis), **PetPuja** (LangGraph), or his **live LeetCode stats & recently solved DSA problems**!"
     }
   ]);
   const [input, setInput] = useState("");
@@ -547,7 +547,7 @@ export default function ChatModal({ isOpen, onClose, initialQuery }) {
                   ? (language === 'hi' ? 'सुन रहा हूँ... बोलिए' : 'Listening... speak now')
                   : isStreaming 
                     ? (language === 'hi' ? 'AI विचार कर रहा है...' : 'AI is reasoning and streaming response...') 
-                    : (language === 'hi' ? 'PetPuja, Cognizant, या AI स्किल्स के बारे में पूछें...' : 'Ask about PetPuja, Cognizant metrics, microservices, or AI skills...')
+                    : (language === 'hi' ? 'Awaaz ChemAI, PetPuja, Cognizant, या AI स्किल्स के बारे में पूछें...' : 'Ask about Awaaz ChemAI, KahinPAY, PetPuja, Cognizant metrics, or AI skills...')
               }
               value={input}
               onChange={(e) => setInput(e.target.value)}

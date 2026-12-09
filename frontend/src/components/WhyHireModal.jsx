@@ -27,7 +27,7 @@ export default function WhyHireModal({ isOpen, onClose, onOpenChatWithQuery }) {
   const lcTopics = leetcodeData?.top_topics?.slice(0, 4).map(t => t.topic).join(', ') || 'Arrays, Binary Search, DP, Two Pointers';
 
   const executivePitch = 
-    `Mayank Kanth delivers a rare dual-competency: production-proven backend engineering (1+ year resolving 50+ defects across distributed microservices, ~28% API latency cut & ~40% SQL speedup at Cognizant, plus Java 17/Spring Boot, Redis idempotency & ECDSA/AES-GCM cryptography in KahinPAY) combined with state-of-the-art GenAI engineering (LangGraph HITL workflows, RAG pipelines, FastAPI SSE streaming, and sub-second Groq LPUs). With ${lcTotal}+ LeetCode problems solved (${lcDiff.Medium} Medium, ${lcDiff.Hard} Hard) and an 8.47 CGPA in B.Tech CSE, Mayank brings immediate velocity and architectural rigor.`;
+    `Mayank Kanth delivers a rare dual-competency: production-proven backend engineering (1+ year resolving 50+ defects across distributed microservices, ~28% API latency cut & ~40% SQL speedup at Cognizant, plus Java 17/Spring Boot, Redis idempotency & ECDSA/AES-GCM cryptography in KahinPAY) combined with state-of-the-art GenAI engineering (Awaaz ChemAI voice-first Hinglish GST billing with Gemini Multimodal & deterministic Decimal math, LangGraph HITL workflows in PetPuja, RAG pipelines, FastAPI SSE streaming, and sub-second Groq LPUs). With ${lcTotal}+ LeetCode problems solved (${lcDiff.Medium} Medium, ${lcDiff.Hard} Hard) and an 8.47 CGPA in B.Tech CSE, Mayank brings immediate velocity and architectural rigor.`;
 
   const handleCopyPitch = () => {
     navigator.clipboard.writeText(executivePitch);
@@ -68,6 +68,7 @@ export default function WhyHireModal({ isOpen, onClose, onOpenChatWithQuery }) {
       title: "Cutting-Edge Generative AI & Agentic Systems",
       subtitle: "LangGraph Multi-Agent Workflows, RAG & FastAPI",
       items: [
+        "Architected Awaaz ChemAI: Voice-first Hinglish GST billing & Code 128 barcode dispatch sticker platform with Dual-Mode NLP (Gemini Multimodal + zero-key RapidFuzz fallback), deterministic Decimal math, edge-tts Hindi voice, and SQLite history.",
         "Architected PetPuja (solo flagship agent): Multi-agent dining orchestrator with stateful graphs, Human-in-the-Loop (HITL) interrupt() workflows, and MemorySaver state checkpointer.",
         "Built the Autonomous Candidate AI Copilot platform: FastAPI + Groq SSE streaming (~300ms TTFT), sliding-window memory, prompt injection defenses, and multimodal Web Speech STT/TTS.",
         "Engineered RAG-based systems at Quy Technology using LangChain and AstraDB vector search for real-time document retrieval and AI assistants."

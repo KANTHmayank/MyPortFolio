@@ -1,7 +1,7 @@
 import React, { useRef, useState } from 'react';
 import { 
   Bot, FileText, ArrowRight, Zap, Database, Activity, 
-  ShieldCheck, Sparkles, ExternalLink, Play, Pause 
+  ShieldCheck, Sparkles, ExternalLink, Play, Pause, Trophy 
 } from 'lucide-react';
 import { GithubIcon } from './Icons';
 
@@ -36,7 +36,7 @@ export default function Hero({ onOpenChat }) {
 
       <p className="hero-subtitle">
         I am <strong>Mayank Kanth</strong>, a Backend &amp; Generative AI Engineer with 1+ year of production experience 
-        optimizing <strong>distributed microservices &amp; SQL systems</strong>, and building full-stack platforms—from <strong>KahinPAY</strong> (Java 17, Spring Boot &amp; Redis) to <strong>LangGraph, FastAPI &amp; RAG</strong> AI agents.
+        optimizing <strong>distributed microservices &amp; SQL systems</strong>, and building full-stack platforms—from <strong>Awaaz ChemAI</strong> (voice-first Hinglish GST billing) and <strong>KahinPAY</strong> (Java 17, Spring Boot &amp; Redis) to <strong>LangGraph, FastAPI &amp; RAG</strong> AI agents.
       </p>
 
       {/* Clean, Non-Redundant Hero Actions */}
@@ -72,6 +72,105 @@ export default function Hero({ onOpenChat }) {
           <FileText size={18} />
           <span>AI Resume</span>
         </a>
+      </div>
+
+      {/* Flagship Project Showcase: Awaaz ChemAI Video Walkthrough */}
+      <div className="petpuja-showcase-wrapper" id="awaaz-chemai-showcase">
+        <div className="petpuja-showcase-card hackathon-showcase-card glass-panel">
+          {/* Mac-Style Window Header */}
+          <div className="video-window-bar">
+            <div className="window-dots">
+              <span className="dot dot-red"></span>
+              <span className="dot dot-yellow"></span>
+              <span className="dot dot-green"></span>
+            </div>
+            <div className="window-title-box">
+              <span className="window-title-badge hackathon-window-badge">HACKATHON BUILD</span>
+              <span className="window-title-text">Awaaz ChemAI Walkthrough • Hinglish GST Billing &amp; Dispatch Stickers</span>
+            </div>
+            <div className="window-status-pill">
+              <span className="status-live-dot"></span>
+              <span>Voice Walkthrough</span>
+            </div>
+          </div>
+
+          {/* Catchy Hackathon Spotlight Ribbon */}
+          <div className="hackathon-spotlight-bar">
+            <div className="hackathon-spotlight-left">
+              <span className="hackathon-trophy-badge" aria-hidden="true">
+                <Trophy size={14} />
+              </span>
+              <span className="hackathon-spotlight-text">
+                Built for the <strong>Scaler &times; Wispr Flow &ldquo;Build for Bharat&rdquo; Hackathon</strong>
+              </span>
+            </div>
+            <span className="hackathon-theme-pill">Theme: Livelihoods &amp; Small Business</span>
+          </div>
+
+          {/* Video Player Display */}
+          <div className="video-screen-container">
+            <video 
+              className="petpuja-video-player"
+              src="/awaaz_chemai_demo.mp4#t=0.1"
+              playsInline
+              preload="metadata"
+              controls
+            />
+          </div>
+
+          {/* Video Metadata & Project Highlights */}
+          <div className="petpuja-showcase-details">
+            <div className="petpuja-details-left">
+              <div className="petpuja-details-header">
+                <span className="project-badge">Hackathon Build • Voice-First GenAI</span>
+                <h3 className="petpuja-project-heading">Awaaz ChemAI – Hinglish GST Billing &amp; Dispatch Stickers</h3>
+              </div>
+              <p className="petpuja-project-summary">
+                Voice-first Hinglish B2B chemical billing assistant turning spoken or typed orders into <strong>GST-compliant A4 Tax Invoice PDFs</strong> and <strong>2-column Code 128 barcode dispatch stickers</strong>. Features <strong>Dual-Mode NLP</strong> (Gemini Multimodal + Zero-Key Local RapidFuzz fallback), deterministic <strong>Decimal CGST/SGST &amp; IGST</strong> math, Indian Hindi neural TTS (<code>edge-tts</code>), and SQLite invoice history.
+              </p>
+              <div className="petpuja-tech-chips">
+                <span className="badge-tech">FastAPI</span>
+                <span className="badge-tech">Gemini Multimodal</span>
+                <span className="badge-tech">RapidFuzz Hinglish NLP</span>
+                <span className="badge-tech">edge-tts (hi-IN)</span>
+                <span className="badge-tech">ReportLab PDF &amp; Barcodes</span>
+                <span className="badge-tech">SQLite</span>
+                <span className="badge-tech">Docker</span>
+              </div>
+            </div>
+
+            <div className="petpuja-details-right">
+              <button 
+                onClick={() => onOpenChat("Explain the architecture of Awaaz ChemAI: how does the Dual-Mode Gemini + Zero-Key Local Hinglish NLP work, and how are deterministic GST invoices and barcode dispatch stickers generated?")}
+                className="btn btn-primary btn-sm"
+                title="Ask AI Copilot about Awaaz ChemAI architecture"
+              >
+                <Sparkles size={14} />
+                <span>Ask AI About Awaaz ChemAI</span>
+              </button>
+
+              <a 
+                href="https://awaaz-chemai.vercel.app/" 
+                target="_blank" 
+                rel="noreferrer"
+                className="btn btn-secondary btn-sm"
+              >
+                <span>Live App</span>
+                <ExternalLink size={14} />
+              </a>
+
+              <a 
+                href="https://github.com/KANTHmayank/awaaz-chemai" 
+                target="_blank" 
+                rel="noreferrer"
+                className="btn btn-secondary btn-sm"
+              >
+                <GithubIcon size={14} />
+                <span>GitHub Code</span>
+              </a>
+            </div>
+          </div>
+        </div>
       </div>
 
       {/* Flagship Project Showcase: PetPuja Video Presentation */}

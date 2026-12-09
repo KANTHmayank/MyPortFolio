@@ -123,7 +123,7 @@ def get_why_hire_data():
     top_topics = ", ".join(t["topic"] for t in lc.get("top_topics", [])[:5])
     return {
         "headline": "Why Mayank Kanth is an Exceptional Backend & GenAI Engineer",
-        "summary": "Mayank bridges enterprise backend engineering (1+ year tuning SQL and debugging distributed microservices at Cognizant, plus Java 17/Spring Boot & Redis idempotency in KahinPAY) with modern autonomous GenAI architectures (LangGraph, FastAPI, RAG, Groq LPUs).",
+        "summary": "Mayank bridges enterprise backend engineering (1+ year tuning SQL and debugging distributed microservices at Cognizant, plus Java 17/Spring Boot & Redis idempotency in KahinPAY) with modern autonomous GenAI architectures (Awaaz ChemAI voice-first Hinglish GST platform, LangGraph, FastAPI, Gemini Multimodal, RAG, and Groq LPUs).",
         "metrics": [
             {
                 "label": "API Latency Reduction",
@@ -174,6 +174,7 @@ def get_why_hire_data():
                 "subtitle": "LangGraph Stateful Agents, RAG Pipelines & FastAPI",
                 "badge": "Next-Gen AI Engineering",
                 "points": [
+                    "Architected Awaaz ChemAI: a voice-first Hinglish B2B GST billing & barcode dispatch sticker platform with Dual-Mode NLP (Gemini Multimodal + zero-key RapidFuzz fallback), deterministic Decimal GST math, edge-tts Hindi voice, and SQLite history.",
                     "Architected PetPuja: autonomous AI dining agent with LangGraph stateful graphs, Human-in-the-Loop (HITL) interrupt() checkpoints, MemorySaver state serialization, and multi-model fallbacks.",
                     "Built the Autonomous Candidate AI Copilot platform: FastAPI + Groq SSE streaming (~300ms TTFT), sliding-window memory, prompt injection defenses, and React 18 multimodal voice/JD matcher.",
                     "Built RAG pipelines and a Hotel Booking AI Assistant at Quy Technology using LangChain, AstraDB vector search, and FastAPI inference services."
@@ -306,6 +307,19 @@ def get_interview_questions():
                     "The backend settlement engine uses Redis atomic operations (SETNX with 24h TTL) and an in-memory fallback to guarantee idempotent settlement and block replay attacks."
                 ],
                 "sample_query": "Explain KahinPAY's architecture: how does it secure offline BLE gossip transactions and enforce idempotent settlement with Redis?"
+            },
+            {
+                "id": "iq-8",
+                "category": "LangGraph & Agentic AI",
+                "difficulty": "Hard",
+                "question": "In Awaaz ChemAI, how did you design the Dual-Mode Hinglish NLP architecture so it works both with Gemini Multimodal audio and zero-key offline without hallucinating GST math?",
+                "focus": "Strategy Pattern NLP fallback, deterministic Decimal GST engine, non-destructive intent guards",
+                "key_points": [
+                    "Separated NLP extraction from financial computation: Gemini Multimodal (google-genai) or LocalHinglishParser (Hindi number-words + Regex + RapidFuzz) only emit structured intents and fields; Python Decimal (ROUND_HALF_UP) deterministically computes CGST/SGST vs. IGST and totals.",
+                    "Added strict intent routing and safety guards (catalogue_inquiry, rate_inquiry, confirm_order, remove_item, patch_draft) so non-order queries never mutate drafts and confirmations auto-save to SQLite instead of wiping orders.",
+                    "Generated print-ready ReportLab A4 GST Invoices and 2-column Code 128 barcode dispatch stickers with HTTP 400 missing-rate guards and edge-tts Indian Hindi voice read-back."
+                ],
+                "sample_query": "Explain Awaaz ChemAI's architecture: how does the Dual-Mode Gemini + Zero-Key Local Hinglish NLP work, and how are deterministic GST invoices and barcode dispatch stickers generated?"
             }
         ]
     }
